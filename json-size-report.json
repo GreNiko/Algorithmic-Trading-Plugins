@@ -1,0 +1,91 @@
+{
+  "files": [
+    {
+      "file": "/workspace/Trading-Engines/Low-Frequency.json",
+      "min_file": "/workspace/Trading-Engines/Low-Frequency.min.json",
+      "orig_bytes": 1438122,
+      "min_bytes": 517378,
+      "orig_gz_bytes": 89920,
+      "min_gz_bytes": 61322
+    },
+    {
+      "file": "/workspace/Trading-Mines/Masters.json",
+      "min_file": "/workspace/Trading-Mines/Masters.min.json",
+      "orig_bytes": 5785272,
+      "min_bytes": 1588779,
+      "orig_gz_bytes": 263920,
+      "min_gz_bytes": 171069
+    },
+    {
+      "file": "/workspace/Trading-Systems/Sparta-WHB-BTC-USDT.json",
+      "min_file": "/workspace/Trading-Systems/Sparta-WHB-BTC-USDT.min.json",
+      "orig_bytes": 584959,
+      "min_bytes": 165214,
+      "orig_gz_bytes": 34009,
+      "min_gz_bytes": 23653
+    },
+    {
+      "file": "/workspace/Trading-Systems/Cointegration strategy.json",
+      "min_file": "/workspace/Trading-Systems/Cointegration strategy.min.json",
+      "orig_bytes": 107322,
+      "min_bytes": 29344,
+      "orig_gz_bytes": 6748,
+      "min_gz_bytes": 4565
+    },
+    {
+      "file": "/workspace/Trading-Systems/BB-Top-Bounce-BTC-USDT.json",
+      "min_file": "/workspace/Trading-Systems/BB-Top-Bounce-BTC-USDT.min.json",
+      "orig_bytes": 533108,
+      "min_bytes": 533108,
+      "orig_gz_bytes": 75282,
+      "min_gz_bytes": 75286
+    },
+    {
+      "file": "/workspace/Trading-Systems/Trading System -  Keltner_Bollinger.json",
+      "min_file": "/workspace/Trading-Systems/Trading System -  Keltner_Bollinger.min.json",
+      "orig_bytes": 95081,
+      "min_bytes": 27486,
+      "orig_gz_bytes": 6591,
+      "min_gz_bytes": 4222
+    },
+    {
+      "file": "/workspace/Trading-Systems/Masters-Lightning-Strike.json",
+      "min_file": "/workspace/Trading-Systems/Masters-Lightning-Strike.min.json",
+      "orig_bytes": 240623,
+      "min_bytes": 63357,
+      "orig_gz_bytes": 13991,
+      "min_gz_bytes": 9370
+    },
+    {
+      "file": "/workspace/Trading-Systems/WEMA system.json",
+      "min_file": "/workspace/Trading-Systems/WEMA system.min.json",
+      "orig_bytes": 78687,
+      "min_bytes": 23383,
+      "orig_gz_bytes": 5440,
+      "min_gz_bytes": 3682
+    },
+    {
+      "file": "/workspace/Trading-Systems/LiveTester-Chart-Scanner.json",
+      "min_file": "/workspace/Trading-Systems/LiveTester-Chart-Scanner.min.json",
+      "orig_bytes": 1929025,
+      "min_bytes": 631485,
+      "orig_gz_bytes": 147690,
+      "min_gz_bytes": 88767
+    },
+    {
+      "file": "/workspace/Trading-Systems/Lightning-Strike-PM-Demo.json",
+      "min_file": "/workspace/Trading-Systems/Lightning-Strike-PM-Demo.min.json",
+      "orig_bytes": 252465,
+      "min_bytes": 67495,
+      "orig_gz_bytes": 14839,
+      "min_gz_bytes": 9930
+    }
+  ],
+  "summary": {
+    "files": 10,
+    "orig_total": 11044664,
+    "min_total": 3647029,
+    "orig_gz_total": 658430,
+    "min_gz_total": 451866
+  }
+}
